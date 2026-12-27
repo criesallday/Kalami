@@ -10,9 +10,9 @@ Turn your voice into clean, formatted text inside any Windows app — code edito
 
 Get the latest Windows installer from the **[Releases page](https://github.com/criesallday/Kalami/releases/latest)**:
 
-1. Download **`Kalami Setup x.x.x.exe`**.
+1. Download **`Kalami.Setup.x.x.x.exe`**.
 2. Run the installer — Kalami installs cleanly with Start Menu and Desktop shortcuts.
-3. Launch **Kalami**, pick your microphone, and press **`Ctrl + Win`** to start dictating anywhere.
+3. Launch **Kalami** — on first run, Kalami automatically downloads and sets up its isolated portable Python 3.12 runtime and local AI engine (**zero manual prerequisites**). Then pick your microphone and press **`Ctrl + Win`** to start dictating anywhere.
 
 > **All versions & updates** are archived under **[Releases](https://github.com/criesallday/Kalami/releases)**.
 
@@ -21,6 +21,7 @@ Get the latest Windows installer from the **[Releases page](https://github.com/c
 ## Key Features
 
 - **100% Local & Private:** Runs offline on your PC using Faster-Whisper. Audio stays in RAM and never leaves your computer.
+- **Zero Prerequisites:** Standalone Windows installer with automatic portable Python 3.12 setup on first launch.
 - **Universal Hardware Support:** Automatic acceleration on NVIDIA GPUs (GTX / RTX via CUDA) and smooth multi-core CPU mode on any Intel or AMD processor (no dedicated GPU required).
 - **Global Flow Shortcuts:**
   - Hold **`Ctrl + Win`** to dictate and release to paste directly at your cursor.
@@ -38,7 +39,7 @@ Get the latest Windows installer from the **[Releases page](https://github.com/c
 
 - **OS:** Windows 10 / 11 (64-bit)
 - **Hardware:** Any Intel or AMD CPU (NVIDIA GTX / RTX GPU recommended for near-instant transcription)
-- **Runtime:** Python 3.10+ (configured automatically on first launch)
+- **Prerequisites:** None — portable Python 3.12 and the local AI engine are installed automatically on first launch (internet connection required once)
 
 ---
 
